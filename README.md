@@ -102,6 +102,7 @@ Git, VS Code, Responsive Design, Cross-browser Compatibility
 * 💼 LinkedIn: https://www.linkedin.com/in/akhlaque-dev
 * 📧 Email: [arssyum@gmail.com](mailto:arssyum@gmail.com)
 * 💻 GitHub: https://github.com/syum-akhlaque
+* 📄 Resume: https://drive.google.com/file/d/1MuBTRzVhj2juA-doA_crDaNnUXrqVVZ0/view?usp=sharing
 
 ---
 
