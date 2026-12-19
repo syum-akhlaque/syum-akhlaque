@@ -18,9 +18,9 @@ I specialize in React.js, Next.js, and TypeScript, with a strong focus on clean 
 
 ## 💼 Experience
 
-### Software Engineer (Contract) – Tenbyte Limited
+### Senior Software Engineer – Tenbyte Limited
 
-**Jul 2025 – Sep 2025**
+**Jul 2025 – Dec 2025**
 
 * Developed customer and admin dashboards using Next.js and TypeScript
 * Integrated REST APIs with Axios and handled async data using TanStack Query
